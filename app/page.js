@@ -347,11 +347,6 @@ export default function Home() {
               <h4>GitHub</h4>
               <p>PanchajanyaThummala</p>
             </a>
-            <div className="contact-card">
-              <div className="contact-icon">📱</div>
-              <h4>Phone</h4>
-              <p>+91 7382275272</p>
-            </div>
           </div>
         </div>
       </section>
