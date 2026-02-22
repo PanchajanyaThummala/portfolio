@@ -332,10 +332,10 @@ export default function Home() {
           </h2>
           <p className="section-desc reveal">Interested in working together? Let&apos;s talk.</p>
           <div className="contact-grid reveal">
-            <a href="mailto:panchajanyathummala@gmail.com" className="contact-card">
+            <a href="mailto:panchajanya1999@gmail.com" className="contact-card">
               <div className="contact-icon">✉️</div>
               <h4>Email</h4>
-              <p>panchajanyathummala@gmail.com</p>
+              <p>panchajanya1999@gmail.com</p>
             </a>
             <a href="https://www.linkedin.com/in/panchajanya-thummala-86662214b/" target="_blank" rel="noopener noreferrer" className="contact-card">
               <div className="contact-icon">🔗</div>
